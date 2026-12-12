@@ -47,7 +47,7 @@
   },
   "peerDependencies": {
     "@opencode/core": "2.0.23",
-    "@opencode/sdk": "2.0.23"
+    "@opencode/sdk": "2.5.1"
   },
   "peerDependenciesMeta": {
     "@opencode/core": {
@@ -59,7 +59,7 @@
   },
   "devDependencies": {
     "@opencode/core": "2.0.23",
-    "@opencode/sdk": "2.0.23",
+    "@opencode/sdk": "2.5.1",
     "@types/node": "24.12.4",
     "typescript": "5.9.3"
   }
